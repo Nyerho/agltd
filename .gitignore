@@ -1,0 +1,5 @@
+# Cloudflare Pages build output
+/dist/
+
+# Local Node.js dependencies
+/node_modules/
